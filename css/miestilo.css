@@ -1,0 +1,19 @@
+.card {
+    height: 100%;
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+.text-clamp {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.texto-justificado {
+    text-align: justify;
+    text-indent: 2em; /* sangría inicial */
+}
