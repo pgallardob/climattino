@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CLIMATTINO</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+     <link rel="icon" type="image/png" href="img/logo.jpg">
+
+
+
+     
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/miestilo.css">
+
+</head>
+
+<body class="bg-success-subtle">
+
+<div class="container py-4">
+
+    <!-- CABECERA -->
+    <header class="row align-items-center mb-3 bg-info-subtle rounded-4 shadow p-3">
+        <div class="col-4 text-start">
+            <img src="img/logo.jpg" class="img-fluid rounded-3 shadow-sm" style="max-height:90px;">
+        </div>
+        <div class="col-4 text-center">
+            <h1 class="fw-bold display-6 mb-0">CLIMATTINO</h1>
+        </div>
+        <div class="col-4"></div>
+    </header>
+
+    <!-- NAVBAR (LINKS A LA DERECHA) -->
+    <nav class="navbar navbar-expand-lg bg-primary-subtle rounded-4 shadow mb-5">
+    <div class="container-fluid">
+
+        <!-- Botón hamburguesa -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menú -->
+        <div class="collapse navbar-collapse justify-content-end" id="menuNavbar">
+            <ul class="navbar-nav gap-4">
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold" href="#contacto">Contacto</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold" href="galeria.html">Galería</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+
+    <!-- CARDS -->
+  <section class="row g-4 mb-5">
+
+    <!-- CARD 1 – CELESTE -->
+    <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card h-100 rounded-4 border border-info shadow-lg">
+            <img src="img/1.jfif" class="card-img-top rounded-top-4">
+            <div class="card-body d-flex flex-column">
+                <p class="card-text text-clamp">
+                    Clark de 9000 BTU generalmente se refiere a su tipo, como Split Muro Inverter Frío/Calor, e incluye características clave como tecnología Inverter, refrigerante R32 (ecológico) y conectividad WiFi, con modelos específicos como el ICRT-09HRE1.
+                </p>
+                <div class="d-flex justify-content-between mt-auto">
+                    <button class="btn btn-outline-primary btn-sm rounded-pill shadow"
+                            data-bs-toggle="modal" data-bs-target="#m1">
+                        Ver características
+                    </button>
+                    <button class="btn btn-primary btn-sm rounded-2 shadow-lg"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalCotizar">
+                        Cotizar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 2 – ROSADO -->
+    <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card h-100 rounded-4 border border-danger shadow-lg">
+            <img src="img/2.jfif" class="card-img-top rounded-top-4">
+            <div class="card-body d-flex flex-column">
+                <p class="card-text text-clamp">
+                    Clark de 12000 BTU no tiene un único nombre, sino que se identifica por su tipo (Split Muro, Inverter, On/Off) y su modelo específico, siendo algunos populares el "Split Muro New Inverter 12000 BTU R32", el "INCA-12HRE1.OM" o "Clark 12000 BTU Split Muro".
+                </p>
+                <div class="d-flex justify-content-between mt-auto">
+                    <button class="btn btn-outline-primary btn-sm rounded-pill shadow"
+                            data-bs-toggle="modal" data-bs-target="#m2">
+                        Ver características
+                    </button>
+                    <button class="btn btn-primary btn-sm rounded-2 shadow-lg"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalCotizar">
+                        Cotizar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 3 – VERDE AGUA -->
+    <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card h-100 rounded-4 border border-success shadow-lg">
+            <img src="img/3.jfif" class="card-img-top rounded-top-4">
+            <div class="card-body d-flex flex-column">
+                <p class="card-text text-clamp">
+                    Clark de 18000 BTU generalmente se llama Split Muro Inverter y suele tener nombres específicos de modelo como INCA-18HRE1.OM o variantes New Inverter R32 con conectividad WiFi, siendo un equipo de alta eficiencia energética.
+                </p>
+                <div class="d-flex justify-content-between mt-auto">
+                    <button class="btn btn-outline-primary btn-sm rounded-pill shadow"
+                            data-bs-toggle="modal" data-bs-target="#m3">
+                        Ver características
+                    </button>
+                    <button class="btn btn-primary btn-sm rounded-2 shadow-lg"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalCotizar">
+                        Cotizar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 4 – AZUL VERDOSO -->
+    <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card h-100 rounded-4 border border-primary shadow-lg">
+            <img src="img/4.jfif" class="card-img-top rounded-top-4">
+            <div class="card-body d-flex flex-column">
+                <p class="card-text text-clamp">
+                    Clark de 24000 BTU se identifica por su tipo y características, siendo comunes los Split Muro Inverter con conectividad WiFi, refrigerante R32 o R410A, y modelos como New Inverter o INCA-24HRE1.OM.
+                </p>
+                <div class="d-flex justify-content-between mt-auto">
+                    <button class="btn btn-outline-primary btn-sm rounded-pill shadow"
+                            data-bs-toggle="modal" data-bs-target="#m4">
+                        Ver características
+                    </button>
+                    <button class="btn btn-primary btn-sm rounded-2 shadow-lg"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalCotizar">
+                        Cotizar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="row g-4 mb-5">
+
+        <div class="col-12 col-lg-6">
+            <div class="card h-100 rounded-4 shadow">
+                <div class="card-body">
+                    <h5>Formulario de Contacto</h5>
+                    <form action="mailto:climattino@climattino.cl" method="post" enctype="text/plain">
+                        <input class="form-control mb-2" name="nombre" placeholder="Nombre" required>
+                        <input class="form-control mb-2" name="correo" type="email" placeholder="Correo" required>
+                        <input class="form-control mb-2" name="telefono" placeholder="Teléfono" required>
+                        <textarea class="form-control mb-3" name="mensaje" rows="4" placeholder="Mensaje"></textarea>
+                        <div class="text-end">
+                            <button class="btn btn-success rounded-pill shadow">
+                                <i class="bi bi-envelope"></i> Enviar
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-lg-6">
+            <div class="card h-100 rounded-4 shadow">
+                <div class="card-body">
+                    <h5>Sobre CLIMATTINO</h5>
+                  <p class="texto-justificado">
+                       <b>CLIMATTINO</b> Es una empresa joven, orientada a entregar soluciones integrales de climatización domiciliaria, con un enfoque en eficiencia energética, confort y confianza. Nos especializamos en la comercialización, instalación y mantención de equipos de aire acondicionado para el hogar, trabajando con tecnología moderna y marcas reconocidas del mercado.
+
+	Nuestro compromiso es brindar un servicio profesional, cercano y transparente, adaptado a las necesidades reales de cada cliente. Entendemos que una correcta climatización no solo mejora la calidad de vida, sino que también impacta en el consumo energético y el cuidado del medio ambiente, por lo que asesoramos de manera responsable en la elección del equipo más adecuado para cada espacio.
+
+	En <b>CLIMATTINO</b> trabajamos día a día para consolidarnos como un aliado confiable en climatización domiciliaria, construyendo relaciones a largo plazo basadas en la calidad del servicio, la seriedad y la satisfacción de nuestros clientes.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+</div>
+
+<!-- MODAL COTIZAR -->
+<div class="modal fade" id="modalCotizar" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 shadow bg-success-subtle">
+
+      <div class="modal-header">
+        <h5 class="modal-title">
+          <i class="bi bi-clipboard-check"></i> Solicitar Cotización
+        </h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <form action="mailto:climattino@climattino.cl" method="post" enctype="text/plain">
+        <div class="modal-body">
+
+          <div class="mb-3">
+            <label class="form-label">
+              <i class="bi bi-person"></i> Nombre
+            </label>
+            <input type="text" name="Nombre" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">
+              <i class="bi bi-envelope"></i> Correo
+            </label>
+            <input type="email" name="Correo" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">
+              <i class="bi bi-telephone"></i> Teléfono
+            </label>
+            <input type="text" name="Telefono" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">
+              <i class="bi bi-snow"></i> Modelo Clark
+            </label>
+            <select name="Modelo" class="form-select" required>
+              <option value="">Seleccione modelo</option>
+              <option>Clark 9000 BTU</option>
+              <option>Clark 12000 BTU</option>
+              <option>Clark 18000 BTU</option>
+              <option>Clark 24000 BTU</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-success rounded-2 shadow">
+            <i class="bi bi-send"></i> Enviar Cotización
+          </button>
+          <button type="button" class="btn btn-secondary rounded-2 shadow" data-bs-dismiss="modal">
+            Salir
+          </button>
+        </div>
+      </form>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+<!-- FOOTER (ICONOS A LA DERECHA) -->
+<footer class="bg-primary-subtle py-4 shadow">
+    <div class="container d-flex justify-content-between align-items-center">
+        <p class="fw-semibold mb-0">CLIMATTINO</p>
+         <div class="d-flex gap-3">
+             <p class="fw-semibold mb-0">Siguenos en:</p>
+            <a href="https://facebook.com" target="_blank" class="btn btn-primary rounded-circle shadow">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" class="btn btn-danger rounded-circle shadow">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://wa.me/56900000000" target="_blank" class="btn btn-success rounded-circle shadow">
+                <i class="bi bi-whatsapp"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+<!-- MODALES (SIN CAMBIOS) -->
+<div class="modal fade" id="m1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-success-subtle rounded-4 shadow">
+<div class="modal-header"><h5>Split Muro Inverter Clark 9000 BTU R32</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+
+
+
+<div class="modal-body"><ul><li><strong>Tecnología:</strong> Inverter, que optimiza el consumo energético y la precisión de la temperatura.</li>
+<li><strong>Capacidad:</strong> 9000 BTU, adecuado para estancias pequeñas (aprox. 15-20 m²).</li>
+<li><strong>Refrigerante:</strong> R32 o R410A, más amigables con el medio ambiente.</li>
+<li><strong>Conectividad:</strong> WiFi integrado para control desde App móvil y asistentes de voz.</li>
+<li><strong>Operación:</strong> Muy silencioso, con modo "Dulces Sueños" para un descanso óptimo.</li>
+<li><strong>Funciones:</strong> Modo Turbo (climatización rápida), temporizador programable, reinicio automático tras cortes de luz, luz nocturna y panel LED digital.</li>
+<li><strong>Eficiencia:</strong> Alta eficiencia energética (Clase A en algunos modelos).</li>
+<li><strong>Control:</strong> Incluye control remoto y conectividad WiFi.</li>
+
+<li><strong>Unidad Interior (Aprox.):</strong> 790x270x190 mm, 8.5 kg.</li>
+<li><strong>Unidad Exterior (Aprox.):</strong> 710x280x460 mm, 20 kg.</li>
+<li><strong>Nivel de Ruido:</strong> Aproximadamente 42-44 dB (modo Quiet).</li>
+<li><strong>Voltaje:</strong> 220-240V, 50Hz.</li>
+</ul></div>
+
+
+<div class="modal-footer"><button class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Salir</button></div>
+</div></div></div>
+
+<div class="modal fade" id="m2"><div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-success-subtle rounded-4 shadow">
+<div class="modal-header"><h5>Split Muro Inverter</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+
+<div class="modal-body"><ul><li><strong>Tecnología Inverter:</strong> Optimiza el consumo energético hasta en un 40%.</li>
+<li><strong>Frío/Calor:</strong> Capacidad para climatizar en verano e invierno.</li>
+<li><strong>Conectividad:</strong> Función Wi-Fi para control remoto desde el celular.</li>
+<li><strong>Refrigerante:</strong> Modelos más nuevos usan R32 (más ecológico), otros R410A.</li>
+<li><strong>Funciones:</strong> Temporizador, modo Sleep (sueño), deshumidificación, modo Turbo, reinicio automático.</li>
+<li><strong>Control:</strong> Incluye control remoto y panel LED digital.</li>
+<li><strong>Cobertura:</strong> Ideal para ambientes de 15 a 23 m².</li>
+<li><strong>Operación:</strong> Silenciosa, con bajo nivel de ruido (ej. 45 dB en modo quiet).</li>
+
+<li><strong>Voltaje:</strong> Generalmente 220V.</li>
+<li><strong>Dimensiones Unidad Interior:</strong> Aprox. 805 x 285 x 194 mm.</li>
+<li><strong>Dimensiones Unidad Exterior:</strong> Aprox. 720 x 280 x 495 mm (varía).</li>
+<li><strong>Flujo de Aire:</strong> 550-600 m³/h (variable).</li>
+</ul></div>
+
+<div class="modal-footer"><button class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Salir</button></div>
+</div></div></div>
+
+<div class="modal fade" id="m3"><div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-success-subtle rounded-4 shadow">
+<div class="modal-header"><h5>Split Muro Inverter</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+
+<div class="modal-body"><ul><li><strong>Tipo:</strong> Split Muro Inverter.</li>
+<li><strong>Capacidad:</strong> 18000 BTU/h (Frío/Calor).</li>
+<li><strong>Refrigerante:</strong> Ecológico R32 (en modelos más recientes).</li>
+<li><strong>Conectividad:</strong> WiFi integrado para control desde app móvil.</li>
+
+<li><strong>Modo Sleep:</strong> Para un descanso más confortable.</li>
+<li><strong>Temporizador:</strong> Permite programar encendido/apagado.</li>
+<li><strong>Auto Restart / Autostart:</strong> Reinicia con la configuración anterior tras un corte de luz.</li>
+<li><strong>Deshumidificación Inteligente:</strong> Mantiene el ambiente seco.</li>
+
+<li><strong>Eficiencia:</strong> Tecnología Inverter para mayor precisión y ahorro energético.</li>
+<li><strong>Diseño:</strong> Compacto, con filtros de fácil acceso y recubrimiento anticorrosivo (Blue Fin) para mayor durabilidad.</li>
+<li><strong>Accesorios:</strong> Generalmente incluye control remoto y kit de tuberías/cables de 3 metros.</li>
+<li><strong>Nivel de Ruido:</strong> Bajo (aproximadamente 46 dB en modo Quiet).</li>
+
+<li><strong>Ahorro de energía:</strong> Gracias a la tecnología Inverter y el refrigerante R32.</li>
+<li><strong>Comodidad:</strong> Control a distancia y funciones inteligentes.</li>
+<li><strong>Sostenibilidad:</strong> Menor impacto ambiental.</li>
+<li><strong>Fácil mantenimiento:</strong> Diseño pensado para una limpieza sencilla.</li>
+</ul></div>
+
+<div class="modal-footer"><button class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Salir</button></div>
+</div></div></div>
+
+<div class="modal fade" id="m4"><div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-success-subtle rounded-4 shadow">
+<div class="modal-header"><h5>Split Muro Inverter New inverter</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+
+<div class="modal-body"><ul><li><strong>Tipo:</strong> Split Muro o Ducto.</li>
+<li><strong>Capacidad:</strong> 24000 BTU/h, para cubrir áreas de hasta 40-50 m².</li>
+<li><strong>Tecnología:</strong> Inverter, que optimiza el consumo y el confort.</li>
+<li><strong>Funciones:</strong> Frío y Calor (bomba de calor).</li>
+<li><strong>Conectividad:</strong> WiFi integrado para control desde app.</li>
+<li><strong>Refrigerante:</strong> Ecológico (R32 o R410A).</li>
+<li><strong>Eficiencia:</strong> Clase A.</li>
+
+<li><strong>Auto-Restart/Auto-Start:</strong> Reinicia con la configuración anterior tras un corte de energía.</li>
+<li><strong>Modo Sleep:</strong> Climatiza eficientemente durante la noche.</li>
+<li><strong>Descongelado Inteligente:</strong> Controlado por microprocesador.</li>
+<li><strong>Deshumidificación:</strong> Elimina la humedad del ambiente.</li>
+<li><strong>Control:</strong> Control remoto y/o por aplicación móvil.</li>
+<li><strong>Incluye:</strong> Kit de instalación básico (cañerías/cables).</li>
+
+<li><strong>Ahorro:</strong> La tecnología Inverter y el refrigerante ecológico reducen el consumo eléctrico y la huella de carbono.</li>
+<li><strong>Confort:</strong> Mantiene la temperatura estable y ofrece modos para diferentes necesidades (dormir, deshumidificar).</li>
+<li><strong>Conveniencia:</strong> Control total desde el celular, ideal para el hogar u oficina.</li>
+</ul></div>
+
+<div class="modal-footer"><button class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Salir</button></div>
+</div></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="main.js"></script>
+</body>
+</html>
